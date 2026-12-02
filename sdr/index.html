@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaga SDR · Intuix</title>
+<meta name="description" content="Candidatura para a vaga de SDR (pré-vendas) da Intuix, PJ, 100% home office.">
+<meta property="og:title" content="Vaga SDR na Intuix · PJ · 100% Home Office">
+<meta property="og:description" content="R$ 3.000 fixos + variável. Candidate-se em 5 minutos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="https://intuix.com.br/wp-content/uploads/2026/02/favicon_intuix-150x150.png">
+<meta name="theme-color" content="#131a22">
+<style>
+/* VOICE: confiante e direto, no tom da Intuix
+   IDEA: uma conversa, uma pergunta por vez, como o roteiro de um SDR
+   PICTURE: a própria pergunta, grande, sobre o fundo azul-marinho da marca
+   COLOUR and TYPE: marinho #131a22 com degradê para #0a2d6d, azul Intuix #1252bf, rosa #cc3366 só para erros e obrigatórias; Montserrat
+   LAYOUT: uma coluna calma, barra de progresso no topo, navegação no canto inferior */
+:root{color-scheme:dark;--bg:#131a22;--deep:#0a2d6d;--ink:#fefefe;--soft:#aac8db;--muted:#71839c;--pri:#1252bf;--prih:#1a62dc;--hi:#6fa3ff;--pink:#e0517f;--line:rgba(170,200,219,.18);--card:rgba(255,255,255,.05);--cardh:rgba(255,255,255,.09)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(99deg,var(--deep) 0%,var(--bg) 100%) fixed;color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:-25% -15% auto auto;width:70vmax;height:70vmax;background:radial-gradient(closest-side,rgba(18,82,191,.35),transparent 70%);pointer-events:none}
+body::after{content:"";position:fixed;inset:auto auto -35% -20%;width:80vmax;height:80vmax;background:radial-gradient(closest-side,rgba(73,119,195,.13),transparent 70%);pointer-events:none}
+.bar{position:fixed;top:0;left:0;right:0;height:4px;background:var(--line);z-index:5}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pri),var(--hi));transition:width .45s ease}
+.brand{position:fixed;top:20px;left:max(5vw,20px);display:flex;align-items:center;gap:14px;font:500 13px Montserrat,sans-serif;color:var(--soft);z-index:5}
+.brand img{height:18px;width:auto;display:block}
+.brand span{padding-left:14px;border-left:1px solid var(--line)}
+main{position:relative;height:100%;display:grid;place-items:center;padding:72px max(5vw,20px) 110px;z-index:1}
+.step{width:min(720px,100%);display:none}
+.step.on{display:block;animation:in .5s cubic-bezier(.2,.7,.2,1)}
+.step.back.on{animation-name:inb}
+@keyframes in{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes inb{from{opacity:0;transform:translateY(-36px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.step.on{animation:none}.bar i{transition:none}}
+.scroll{max-height:calc(100vh - 200px);max-height:calc(100dvh - 200px);overflow-y:auto;padding:4px 4px 8px;margin:-4px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:100px;font-size:13px;color:var(--soft);margin-bottom:22px;background:rgba(255,255,255,.03)}
+.pill svg{width:15px;height:15px;color:#4ade80}
+.num{display:flex;align-items:center;gap:8px;color:var(--hi);font:600 14px Montserrat,sans-serif;margin-bottom:10px}
+.num svg{width:14px;height:14px}
+.num .sec{color:var(--soft);font-weight:500;margin-left:4px}
+h1,h2{font-family:Montserrat,sans-serif;font-weight:600;line-height:1.15;text-wrap:balance;margin:0 0 14px;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5.4vw,50px);line-height:1.08}
+h2{font-size:clamp(22px,3.2vw,30px)}
+h2 .req{color:var(--pink)}
+.help{color:var(--soft);margin:0 0 26px;font-size:16.5px;max-width:62ch}
+.facts{list-style:none;padding:0;margin:26px 0 34px;display:grid;gap:12px}
+.facts li{display:flex;gap:14px;align-items:baseline;font-size:17px;font-weight:500}
+.facts li span{color:var(--muted);font-size:13px;font-weight:500;width:120px;flex:none}
+input.txt,textarea.txt{width:100%;background:transparent;border:0;border-bottom:2px solid var(--muted);color:var(--ink);font:500 clamp(20px,2.8vw,26px) Montserrat,sans-serif;padding:8px 2px 10px;outline:none;transition:border-color .2s;border-radius:0}
+textarea.txt{resize:none;min-height:56px;line-height:1.4;font-size:clamp(18px,2.2vw,21px)}
+.txt::placeholder{color:rgba(170,200,219,.35)}
+.txt:focus{border-color:var(--hi)}
+.opts{display:grid;gap:10px;max-width:560px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:52px;padding:10px 16px 10px 10px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:500 16px Montserrat,sans-serif;text-align:left;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}
+.opt:hover{background:var(--cardh);border-color:rgba(170,200,219,.32)}
+.opt:active{transform:scale(.99)}
+.opt kbd{flex:none;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--muted);border-radius:7px;font:600 12px Montserrat,sans-serif;color:var(--soft);background:transparent}
+.opt .lbl{flex:1}
+.opt .ck{flex:none;opacity:0;color:var(--hi);transition:opacity .15s}
+.opt[aria-checked=true]{border-color:var(--hi);background:rgba(18,82,191,.32)}
+.opt[aria-checked=true] kbd{background:var(--pri);border-color:var(--pri);color:#fff}
+.opt[aria-checked=true] .ck{opacity:1}
+.opt.blink{animation:blink .28s 2}
+@keyframes blink{50%{background:rgba(18,82,191,.55)}}
+.row{display:flex;align-items:center;gap:16px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;background:var(--pri);color:#fff;border:0;border-radius:100px;font:600 16px Montserrat,sans-serif;cursor:pointer;transition:background .15s,transform .1s;box-shadow:0 8px 24px rgba(18,82,191,.35)}
+.btn:hover{background:var(--prih)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn svg{width:18px;height:18px}
+.hint{color:var(--muted);font-size:13px}
+.hint kbd{font:600 11px Montserrat,sans-serif;border:1px solid var(--muted);border-radius:4px;padding:1px 6px;color:var(--soft)}
+.err{min-height:24px;margin-top:14px;color:var(--pink);font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}
+.err:empty{visibility:hidden}
+.nav{position:fixed;right:max(5vw,20px);bottom:24px;display:flex;gap:2px;z-index:5}
+.nav button{width:44px;height:44px;display:grid;place-items:center;background:var(--pri);color:#fff;border:0;cursor:pointer}
+.nav button:hover:not(:disabled){background:var(--prih)}
+.nav button:first-child{border-radius:100px 0 0 100px}.nav button:last-child{border-radius:0 100px 100px 0}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav svg{width:18px;height:18px}
+.count{position:fixed;left:max(5vw,20px);bottom:36px;color:var(--muted);font-size:13px;font-weight:500;z-index:5}
+.hidden{display:none!important}
+button:focus-visible{outline:2px solid var(--hi);outline-offset:3px}.txt:focus-visible{outline:none}
+.done-mark{width:72px;height:72px;border-radius:50%;background:var(--pri);display:grid;place-items:center;margin-bottom:24px;box-shadow:0 10px 30px rgba(18,82,191,.45)}
+.done-mark svg{width:34px;height:34px;color:#fff}
+.note{color:var(--soft);font-size:14px;margin-top:18px}
+.note a{color:var(--hi)}
+@media (max-width:600px){
+  body{font-size:16px}
+  main{place-items:start center;padding-top:80px}
+  .facts li{flex-direction:column;gap:0}.facts li span{width:auto}
+  .hint.desk{display:none}
+  .brand span{display:none}
+  .count{bottom:34px}
+}
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<div class="brand"><img src="https://intuix.com.br/wp-content/uploads/2026/03/logo_intuix.png" alt="Intuix" width="92" height="18"><span id="brandtxt">Vaga SDR · candidatura</span></div>
+<main id="app" aria-live="polite"></main>
+<div class="count" id="count"></div>
+<div class="nav" id="nav">
+  <button id="up" aria-label="Pergunta anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button>
+  <button id="down" aria-label="Próxima pergunta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+</div>
+<iframe name="gf_sink" id="gf_sink" title="envio" class="hidden"></iframe>
+
+<script>
+{
+const FORM_ID = "1FAIpQLSeAB8bSzRKZvHv5zHU-2DupEhghbMIy1q7_qQ9Ec9AmFsaddw";
+const POST_URL = "https://docs.google.com/forms/d/e/" + FORM_ID + "/formResponse";
+const FALLBACK_URL = "https://forms.gle/JPFUKFEfUihmFUC19";
+let KEY = "vaga-intuix-rascunho";
+
+// t: tipo (text, email, tel, url, long, one, many). entry: id do Google Form. opts devem bater exatamente com o Form.
+const VAGAS = {
+  sdr: { key:"sdr", form:"SDR", nome:"SDR", titulo:"Vem ser SDR na Intuix", fixo:"R$ 3.000",
+    pitch:"Estamos buscando alguém que goste de abrir conversas, qualificar leads e marcar reuniões para nosso time de vendas.",
+    dia:"Contato com leads por telefone, WhatsApp e LinkedIn, CRM e Google Meet" },
+  vendedor: { key:"vendedor", form:"Vendedor(a)", nome:"Vendedor(a)", titulo:"Vem ser vendedor(a) na Intuix", fixo:"R$ 4.000",
+    pitch:"Estamos buscando alguém que goste de conduzir reuniões, entender a dor do cliente e fechar negócio.",
+    dia:"Venda consultiva por Google Meet e telefone, negociações pelo WhatsApp e atualização do CRM" },
+};
+const VAGA_ENTRY = 214094022;
+
+// t: tipo (text, email, tel, url, long, one, many). entry: id do Google Form. opts devem bater exatamente com o Form.
+// only: "sdr" | "vendedor" para perguntas de uma vaga só. q/help podem ser objeto {sdr, vendedor}.
+const EXP = ["Nenhuma experiência","Menos de 6 meses","De 6 meses a 1 ano","De 1 a 2 anos","Mais de 2 anos"];
+const ALL = [
+  { id:"nome", entry:1784299905, t:"text", q:"Para começar, qual é o seu nome completo?", ph:"Digite seu nome", req:true },
+  { id:"cnpj", entry:1112695815, t:"one", q:"Prazer, {nome}! A vaga é PJ. Você tem CNPJ ativo ou abriria um?", help:"Pode ser MEI ou outro tipo de empresa.", opts:["Sim, já tenho CNPJ ativo","Não tenho, mas abro se for aprovado(a)","Não tenho interesse em atuar como PJ"], ko:["Não tenho interesse em atuar como PJ"], req:true },
+  { id:"modelo", entry:2011531511, t:"one", q:"O modelo é {fixo} fixos por mês + variável por performance, 100% home office. Isso atende o que você busca hoje?", opts:["Sim, atende","Não atende"], ko:["Não atende"], req:true },
+  { id:"email", entry:1432183018, t:"email", q:"Qual é o seu melhor e-mail?", ph:"nome@exemplo.com", req:true },
+  { id:"whats", entry:653586339, t:"tel", q:"E o seu WhatsApp, com DDD?", ph:"(11) 91234-5678", req:true },
+  { id:"cidade", entry:1308216215, t:"text", q:"De qual cidade e estado você é?", ph:"Ex.: Curitiba / PR", req:true },
+  { id:"linkedin", entry:1540187350, t:"url", q:"Cole aqui o link do seu perfil no LinkedIn.", ph:"linkedin.com/in/seu-perfil", req:true },
+  { id:"sdr_exp", only:"sdr", entry:1247340065, t:"one", q:"Quanto tempo de experiência você possui como SDR, BDR ou pré-vendas?", opts:["Não possuo experiência","Menos de 1 ano","De 1 a 2 anos","De 2 a 3 anos","Mais de 3 anos"], ko:["Não possuo experiência"], req:true },
+  { id:"sdr_mod", only:"sdr", entry:269886484, t:"one", q:"Com quais modalidades de prospecção você já trabalhou?", help:"Inbound: leads que chegam até a empresa. Outbound: você vai atrás do cliente.", opts:["Inbound (leads recebidos)","Outbound (prospecção ativa)","Ambas","Nenhuma"], ko:["Nenhuma"], req:true },
+  { id:"sdr_lig", only:"sdr", entry:192743208, t:"one", q:"Qual era sua média diária de ligações comerciais?", opts:["Até 20","De 21 a 50","De 51 a 80","De 81 a 100","Mais de 100","Não realizava ligações"], ko:["Não realizava ligações"], req:true },
+  { id:"sdr_reun", only:"sdr", entry:556641190, t:"one", q:"Quantas reuniões comerciais qualificadas você gerava, em média, por mês?", opts:["Até 10","De 11 a 20","De 21 a 40","De 41 a 60","Mais de 60","Não acompanhava esse indicador"], req:true },
+  { id:"sdr_canais", only:"sdr", entry:329152634, t:"many", q:"Quais canais você já utilizou para prospecção ativa?", help:"Escolha quantos quiser.", opts:["Telefone","WhatsApp","LinkedIn","E-mail"], req:true },
+  { id:"sdr_crm", only:"sdr", entry:219532786, t:"text", q:"Com quais ferramentas de CRM você já trabalhou?", help:"Pode listar mais de uma. Se nunca usou, escreva “nenhuma”.", ph:"Ex.: HubSpot, Pipedrive, Moskit", req:true },
+  { id:"sdr_seg", only:"sdr", entry:2026240460, t:"many", q:"Você possui experiência comercial em algum dos segmentos abaixo?", help:"Escolha quantos quiser.", opts:["Tecnologia e SaaS","Serviços recorrentes","Vendas B2B","Vendas B2C","Outros"], req:true },
+  { id:"v_exp", only:"vendedor", sec:"Experiência profissional", entry:1113668697, t:"one", q:"Quanto tempo de experiência você possui com vendas consultivas e fechamento de negócios?", opts:["Não possuo experiência","Menos de 1 ano","De 1 a 2 anos","De 2 a 3 anos","De 3 a 5 anos","Mais de 5 anos"], ko:["Não possuo experiência"], req:true },
+  { id:"v_perfil", only:"vendedor", sec:"Experiência profissional", entry:979236834, t:"many", q:"Qual era o perfil dos seus clientes?", help:"Selecione todas as opções que se aplicam.", opts:["Pessoa física (B2C)","Micro e pequenas empresas","Médias empresas","Grandes empresas"], req:true },
+  { id:"v_seg", only:"vendedor", sec:"Experiência profissional", entry:1082781412, t:"many", q:"Em quais segmentos você possui experiência comercial?", help:"Selecione todas as opções que se aplicam.", opts:["Tecnologia e SaaS","Consultoria empresarial","Serviços recorrentes","Serviços financeiros","Produtos físicos","Outros"], req:true },
+  { id:"v_ticket", only:"vendedor", sec:"Experiência profissional", entry:1733612515, t:"one", q:"Qual era o ticket médio por contrato comercializado?", opts:["Até R$ 500,00","De R$ 501,00 a R$ 1.000,00","De R$ 1.001,00 a R$ 5.000,00","De R$ 5.001,00 a R$ 10.000,00","Acima de R$ 10.000,00","Não acompanhava esse indicador"], req:true },
+  { id:"v_modelo", only:"vendedor", sec:"Experiência profissional", entry:191113997, t:"many", q:"Qual era o modelo de comercialização dos produtos ou serviços?", help:"Selecione todas as opções que se aplicam.", opts:["Venda pontual","Assinatura mensal","Contratos anuais","Projetos personalizados"], req:true },
+  { id:"v_reun", only:"vendedor", sec:"Performance comercial", entry:1601367235, t:"one", q:"Quantas reuniões comerciais você realizava, em média, por mês?", opts:["Até 50 reuniões","De 51 a 100 reuniões","De 101 a 150 reuniões","De 151 a 199 reuniões","De 200 a 250 reuniões","Mais de 250 reuniões","Não acompanhava esse indicador"], req:true },
+  { id:"v_volume", only:"vendedor", sec:"Performance comercial", entry:1720405166, t:"one", q:"Nossa operação comercial trabalha com uma meta mínima de 10 reuniões comerciais por dia, cerca de 200 por mês. Você se considera preparado(a) para atuar nesse volume, mantendo a qualidade das apresentações, negociações e follow-ups?", opts:["Sim, já trabalhei com esse volume ou superior.","Sim, embora tenha trabalhado com volumes menores.","Não tenho certeza, mas estou disposto(a) a me adaptar.","Não, prefiro trabalhar com um volume menor de reuniões."], ko:["Não, prefiro trabalhar com um volume menor de reuniões."], req:true },
+  { id:"v_conv", only:"vendedor", sec:"Performance comercial", entry:1808076263, t:"one", q:"Qual era sua taxa média de conversão de reuniões comerciais em vendas?", help:"Exemplo: de cada 10 reuniões, se você fechava 2 vendas, sua conversão era de 20%.", opts:["Abaixo de 10%","De 10% a 20%","Acima de 20% até 30%","Acima de 30% até 50%","Acima de 50%","Não acompanhava esse indicador"], req:true },
+  { id:"v_crm", only:"vendedor", sec:"Performance comercial", entry:851484862, t:"text", q:"Com quais ferramentas de CRM você já trabalhou?", help:"Pode listar mais de uma. Se nunca usou, escreva “nenhuma”.", ph:"Ex.: HubSpot, Pipedrive, Moskit", req:true },
+  { id:"v_demo", only:"vendedor", sec:"Performance comercial", entry:1889124527, t:"one", q:"Você possui experiência com demonstração de softwares ou plataformas tecnológicas em reuniões comerciais?", opts:["Sim","Não"], req:true },
+  { id:"v_pret", only:"vendedor", sec:"Perfil comportamental", entry:692738328, t:"one", q:"Qual remuneração mensal total você pretende alcançar, considerando fixo e variável?", opts:["Até R$ 5.000,00","Acima de R$ 5.000,00 até R$ 7.000,00","Acima de R$ 7.000,00 até R$ 10.000,00","Acima de R$ 10.000,00 até R$ 15.000,00","Acima de R$ 15.000,00"], req:true },
+  { id:"v_obj", only:"vendedor", sec:"Perfil comportamental", entry:937105185, t:"long", q:"Após uma apresentação comercial, o cliente informa: “Gostei muito da solução, mas achei o valor alto e preciso pensar”. Como você conduziria essa negociação?", help:"Escreva como se estivesse falando com ele.", ph:"Escreva sua resposta…", req:true },
+  { id:"estrutura", entry:1942412498, t:"one", q:"Você tem estrutura para trabalhar de casa?", help:"Computador, internet estável, fone com microfone e um lugar silencioso para ligações e reuniões.", opts:["Sim, tenho tudo","Tenho parte da estrutura","Não tenho"], req:true },
+  { id:"inicio", entry:1363090838, t:"one", q:"Se for aprovado(a), quando consegue começar?", opts:["Imediata","Em até 15 dias","Em até 30 dias","Mais de 30 dias"], req:true },
+];
+const VAGA_FIXA = "sdr"; // esta página é só desta vaga
+let V = null, Q = [];
+const setVaga = (k) => {
+  V = VAGAS[k] || null;
+  Q = V ? ALL.filter(q => !q.only || q.only === V.key) : [];
+  document.getElementById("brandtxt").textContent = V ? "Vaga " + V.nome + " · candidatura" : "Vagas abertas";
+  document.title = V ? "Vaga " + V.nome + " · Intuix" : "Vagas · Intuix";
+};
+
+let A = {};
+const loadDraft = () => { KEY = "vaga-intuix-" + V.key; try { A = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { A = {}; } };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(A)); } catch (e) {} };
+
+const app = document.getElementById("app"), bar = document.getElementById("bar"), count = document.getElementById("count");
+const up = document.getElementById("up"), down = document.getElementById("down"), nav = document.getElementById("nav");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const first = () => (A.nome || "").trim().split(/\s+/)[0] || "";
+const L = "ABCDEFGHIJ";
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+let cur = -1, busy = false; // -1 = boas-vindas, Q.length = fim
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform || "");
+
+function title(q) {
+  const n = first();
+  const raw = typeof q.q === "object" ? q.q[V.key] : q.q;
+  let t = esc(raw).replace("{nome}", n ? esc(n) : "").replace("Prazer, !", "Prazer!").replace("{fixo}", V.fixo);
+  return t + (q.req ? ' <span class="req" aria-label="obrigatória">*</span>' : "");
+}
+
+function welcome() {
+  return `<section class="step" data-s="-1">
+    <div class="pill">${shield}Escolhida por +40 mil empresas</div>
+    <h1>${esc(V.titulo)}</h1>
+    <p class="help">${esc(V.pitch)} Tempo: 5 minutos</p>
+    <ul class="facts">
+      <li><span>Remuneração</span>${esc(V.fixo)} fixos + variável por performance</li>
+      <li><span>Contratação</span>PJ, 100% home office</li>
+      <li><span>No dia a dia</span>${esc(V.dia)}</li>
+    </ul>
+    <div class="row"><button class="btn" data-go>Quero me candidatar ${arrow}</button><span class="hint desk">ou pressione <kbd>Enter ↵</kbd></span></div>
+  </section>`;
+}
+const shield = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>';
+
+function stepHTML(q, i) {
+  const v = A[q.id];
+  let body = "";
+  if (q.t === "one" || q.t === "many") {
+    const sel = q.t === "many" ? (Array.isArray(v) ? v : []) : [v];
+    body = `<div class="opts" role="${q.t === "one" ? "radiogroup" : "group"}" aria-label="Opções">` + q.opts.map((o, k) =>
+      `<button type="button" class="opt" role="${q.t === "one" ? "radio" : "checkbox"}" aria-checked="${sel.includes(o)}" data-k="${k}"><kbd>${L[k]}</kbd><span class="lbl">${esc(o)}</span><span class="ck">${check}</span></button>`).join("") + `</div>`;
+  } else if (q.t === "long") {
+    body = `<textarea class="txt" rows="1" id="f_${q.id}" placeholder="${esc(q.ph || "")}" aria-label="Sua resposta">${esc(v || "")}</textarea>`;
+  } else {
+    const it = { email: "email", tel: "tel", url: "url" }[q.t] || "text";
+    const ac = { nome: "name", email: "email", whats: "tel", cidade: "address-level2" }[q.id] || "off";
+    body = `<input class="txt" id="f_${q.id}" type="${it}" inputmode="${q.t === "tel" ? "tel" : q.t === "email" ? "email" : q.t === "url" ? "url" : "text"}" autocomplete="${ac}" placeholder="${esc(q.ph || "")}" value="${esc(v || "")}" aria-label="Sua resposta">`;
+  }
+  const last = i === Q.length - 1;
+  const hint = q.t === "long" ? `<span class="hint desk"><kbd>Shift</kbd> + <kbd>Enter ↵</kbd> para nova linha</span>`
+    : q.t === "one" ? `<span class="hint desk">ou tecle a letra da opção</span>`
+    : `<span class="hint desk">pressione <kbd>Enter ↵</kbd></span>`;
+  return `<section class="step" data-s="${i}"><div class="scroll">
+    <div class="num">${i + 1} ${arrow}${q.sec ? `<span class="sec">${esc(q.sec)}</span>` : ""}</div>
+    <h2>${title(q)}</h2>
+    ${q.help ? `<p class="help">${esc(q.help)}</p>` : `<div style="height:14px"></div>`}
+    ${body}
+    <div class="err" role="alert"></div>
+    <div class="row"><button class="btn" data-go>${last ? "Enviar candidatura" : (q.t === "one" ? "OK" : "OK")} ${last ? "" : check}</button>${last ? "" : hint}</div>
+  </div></section>`;
+}
+
+function doneHTML() {
+  const n = first();
+  return `<section class="step" data-s="${Q.length}">
+    <div class="done-mark">${check.replace('width="18" height="18"', "")}</div>
+    <h1>${n ? "Obrigado, " + esc(n) + "!" : "Obrigado!"}<br>Candidatura enviada.</h1>
+    ${PREVIEW ? `<p class="pill" style="margin:0 0 18px">Modo prévia: nada foi enviado para a planilha.</p>` : ""}
+    <p class="help">Vamos analisar todas as respostas com calma. Se o seu perfil seguir no processo, a gente chama você pelo WhatsApp ou e-mail para uma conversa.</p>
+  </section>`;
+}
+
+function outHTML() {
+  const n = first();
+  return `<section class="step" data-s="out">
+    <h1>${n ? "Obrigado, " + esc(n) + "!" : "Obrigado!"}</h1>
+    <p class="help">Agradecemos muito o seu interesse. Pelo que você respondeu, o seu perfil não está alinhado ao que buscamos para esta vaga neste momento, então não vamos seguir com a candidatura agora.</p>
+    <p class="help">Se a sua situação mudar ou abrirmos uma vaga em outro formato, vai ser ótimo receber você de novo. Boa sorte na sua busca!</p>
+  </section>`;
+}
+
+function failHTML() {
+  return `<section class="step" data-s="fail">
+    <h2>Não conseguimos enviar daqui.</h2>
+    <p class="help">Pode ser a conexão ou algum bloqueio do navegador. Suas respostas estão salvas nesta página: tente de novo, ou use o formulário alternativo.</p>
+    <div class="row"><button class="btn" id="retry">Tentar de novo ${arrow}</button></div>
+    <p class="note">Formulário alternativo: <a href="${FALLBACK_URL}" target="_blank" rel="noopener">${FALLBACK_URL.replace("https://", "")}</a></p>
+  </section>`;
+}
+
+function render(i, dir) {
+  const prev = cur; cur = i;
+  let html = i === -1 ? welcome() : i === Q.length ? doneHTML() : i === "fail" ? failHTML() : i === "out" ? outHTML() : stepHTML(Q[i], i);
+  app.innerHTML = html;
+  const s = app.firstElementChild;
+  if (dir < 0) s.classList.add("back");
+  requestAnimationFrame(() => s.classList.add("on"));
+  const n = typeof i === "number" ? i : Q.length;
+  const pct = i === -1 ? 0 : Math.round((Math.min(n, Q.length) / Q.length) * 100);
+  bar.style.width = pct + "%";
+  const inQ = typeof i === "number" && i >= 0 && i < Q.length;
+  count.textContent = inQ ? `${i + 1} de ${Q.length}` : "";
+  nav.classList.toggle("hidden", !inQ);
+  up.disabled = !inQ || i === 0; down.disabled = !inQ || i === Q.length - 1;
+  bind(s, i);
+}
+
+function bind(s, i) {
+  s.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => next()));
+  const r = s.querySelector("#retry"); if (r) r.addEventListener("click", submit);
+  if (typeof i !== "number" || i < 0 || i >= Q.length) return;
+  const q = Q[i];
+  const f = s.querySelector(".txt");
+  if (f) {
+    const grow = () => { if (f.tagName === "TEXTAREA") { f.style.height = "auto"; f.style.height = Math.min(f.scrollHeight, 260) + "px"; } };
+    grow();
+    f.addEventListener("input", () => {
+      if (q.t === "tel") f.value = maskTel(f.value);
+      A[q.id] = f.value; save(); grow(); setErr("");
+    });
+    setTimeout(() => { try { f.focus({ preventScroll: true }); const l = f.value.length; f.setSelectionRange && f.setSelectionRange(l, l); } catch (e) {} }, 380);
+  }
+  s.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => pick(q, +b.dataset.k)));
+}
+
+function pick(q, k) {
+  const o = q.opts[k]; if (o === undefined || busy) return;
+  const btn = app.querySelector(`.opt[data-k="${k}"]`);
+  if (q.t === "one") {
+    A[q.id] = o; save();
+    app.querySelectorAll(".opt").forEach(b => b.setAttribute("aria-checked", b === btn));
+    btn.classList.add("blink"); setErr("");
+    if (cur !== Q.length - 1) { busy = true; setTimeout(() => { busy = false; next(); }, 520); }
+  } else {
+    let v = Array.isArray(A[q.id]) ? A[q.id].slice() : [];
+    if (v.includes(o)) v = v.filter(x => x !== o);
+    else { v.push(o); if (q.excl) v = o === q.excl ? [o] : v.filter(x => x !== q.excl); }
+    A[q.id] = v; save(); setErr("");
+    app.querySelectorAll(".opt").forEach(b => b.setAttribute("aria-checked", v.includes(q.opts[+b.dataset.k])));
+  }
+}
+
+function maskTel(v) {
+  const d = v.replace(/\D/g, "").replace(/^55(?=\d{10,11}$)/, "").slice(0, 11);
+  if (d.length <= 2) return d.length ? "(" + d : "";
+  if (d.length <= 6) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
+  if (d.length <= 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+  return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+}
+
+function setErr(m) {
+  const e = app.querySelector(".err"); if (!e) return;
+  e.innerHTML = m ? '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>' + esc(m) : "";
+}
+
+function check_(q) {
+  const v = A[q.id];
+  const empty = v === undefined || v === null || (Array.isArray(v) ? v.length === 0 : String(v).trim() === "");
+  if (empty) return q.req ? (q.t === "one" ? "Escolha uma opção para continuar." : q.t === "many" ? "Escolha pelo menos uma opção." : "Essa resposta é obrigatória.") : "";
+  const s = String(v).trim();
+  if (q.t === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s)) return "Esse e-mail parece incompleto. Confere pra gente?";
+  if (q.t === "tel" && s.replace(/\D/g, "").length < 10) return "Coloque o número com DDD, por favor.";
+  if (q.id === "linkedin" && !/linkedin\.com\//i.test(s)) return "Cole o link completo do perfil, tipo linkedin.com/in/seu-nome.";
+  if (q.id === "nome" && s.split(/\s+/).length < 2) return "Coloque nome e sobrenome, por favor.";
+  if (q.t === "long" && s.length < 15) return "Conta um pouco mais, a resposta está bem curta.";
+  return "";
+}
+
+function next() {
+  if (busy) return;
+  if (cur === -1) return render(0, 1);
+  if (typeof cur !== "number" || cur >= Q.length) return;
+  const q = Q[cur], m = check_(q);
+  if (m) { setErr(m); const f = app.querySelector(".txt"); if (f) f.focus(); return; }
+  if (q.ko && q.ko.includes(A[q.id])) { try { localStorage.removeItem(KEY); } catch (e) {} bar.style.width = "100%"; return render("out", 1); }
+  if (cur === Q.length - 1) return submit();
+  render(cur + 1, 1);
+}
+function prev() { if (typeof cur === "number" && cur > 0 && cur < Q.length) render(cur - 1, -1); }
+
+const PREVIEW = /claude|anthropic|usercontent/i.test(location.hostname);
+function submit() {
+  const bad = Q.findIndex(q => check_(q));
+  if (bad > -1) { render(bad, -1); setTimeout(() => setErr(check_(Q[bad])), 60); return; }
+  const btn = app.querySelector("[data-go]"); if (btn) { btn.disabled = true; btn.textContent = "Enviando…"; }
+  if (PREVIEW) { try { localStorage.removeItem(KEY); } catch (e) {} render(Q.length, 1); return; }
+  busy = true;
+  const form = document.createElement("form");
+  form.method = "POST"; form.action = POST_URL; form.target = "gf_sink"; form.className = "hidden";
+  const add = (n, v) => { const i = document.createElement("input"); i.type = "hidden"; i.name = n; i.value = v; form.appendChild(i); };
+  Q.forEach(q => {
+    const v = A[q.id];
+    if (v === undefined || v === "" || (Array.isArray(v) && !v.length)) return;
+    (Array.isArray(v) ? v : [String(v).trim()]).forEach(x => add("entry." + q.entry, x));
+  });
+  add("entry." + VAGA_ENTRY, V.form);
+  add("fvv", "1"); add("pageHistory", "0");
+  document.body.appendChild(form);
+  const sink = document.getElementById("gf_sink");
+  let ok = false;
+  const onload = () => { ok = true; busy = false; try { localStorage.removeItem(KEY); } catch (e) {} render(Q.length, 1); };
+  sink.addEventListener("load", onload, { once: true });
+  try { form.submit(); } catch (e) {}
+  setTimeout(() => { form.remove(); if (!ok) { sink.removeEventListener("load", onload); busy = false; render("fail", 1); } }, 12000);
+}
+
+up.addEventListener("click", prev);
+down.addEventListener("click", () => next());
+
+document.addEventListener("keydown", e => {
+  if (e.isComposing) return;
+  const tag = (e.target.tagName || "").toLowerCase();
+  if (e.key === "Enter") {
+    if (tag === "textarea" && e.shiftKey) return;
+    if (tag === "button" && !e.target.hasAttribute("data-go")) return;
+    e.preventDefault(); next(); return;
+  }
+  if (tag === "input" || tag === "textarea") return;
+  if (typeof cur === "number" && cur >= 0 && cur < Q.length) {
+    const q = Q[cur];
+    if (q.opts && /^[a-j]$/i.test(e.key)) { const k = L.indexOf(e.key.toUpperCase()); if (k < q.opts.length) { e.preventDefault(); pick(q, k); } }
+    if (e.key === "ArrowUp" || e.key === "PageUp") { e.preventDefault(); prev(); }
+    if (e.key === "ArrowDown" || e.key === "PageDown") { e.preventDefault(); next(); }
+  }
+});
+
+setVaga(VAGA_FIXA);
+loadDraft();
+render(-1, 1);
+}
+</script>
+</body>
+</html>
